@@ -1,0 +1,8 @@
+streamlit
+pandas
+prophet
+alpha_vantage
+plotly
+scikit-learn
+ta
+numpy
